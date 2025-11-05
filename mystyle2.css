@@ -1,0 +1,291 @@
+body{
+	background: rgb(255,255,255);
+
+}
+.navbar{
+	font-size: 1.2rem;
+	width: 100%;
+	height: 60px;
+	background: #fff;
+	display: flex;
+	justify-content: space-between;
+	position:fixed;
+	top:0;
+	left:0;
+	z-index: 2220;
+
+}
+#navTextLogoid{
+	width: 100px;
+	height: 60px;
+}
+.firstContainer{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap:35px;
+	margin-left: 20px;
+	margin-right: 20px;
+
+	
+}
+#yellow-part{
+	width: 100%;
+	height: 1.2px;
+	background: orange;
+}
+.navText a {        
+    width: 100px;           
+    height: 60px;           
+    text-decoration: none;
+    color: black;
+    background: transparent;
+}
+.firstContainer a:hover{
+	text-decoration: underline;
+	background: orange;
+}
+.container1{
+	width: 100%;
+	height: 100%;
+	display: flex;
+}
+*{
+	font-family: Poppins,sans-serif;
+	margin:0;
+	padding:0;
+}
+
+.imageside{
+	width: 70%;
+	height:100%;
+	background:url("pegasus.jpg");
+	background-position: center;
+	background-size:cover;
+	background-repeat: no-repeat;
+}
+.loginside{
+	width:30%;
+	height:100%;
+	background: #fff;
+	display: flex;
+	flex-direction: column;
+	align-items:center ;
+
+}
+.UnderLogoText{
+	display: flex;
+	font-size: 1.1rem;
+	gap:5px;
+}
+.UnderLogoText a{
+	text-decoration:underline;
+	color:rgb(255,180,62);
+
+}
+.UnderLogoText a:hover{
+
+	color:aqua;
+}
+
+.logo{
+	margin-top:30px;
+}
+.loginside form{
+	display: flex;
+	flex-direction: column;
+	gap:8px;
+}
+.loginside form p{
+	font-weight: 30px;
+}
+.inputbox{
+	padding:10px ;
+	width: 400px;
+	height: 45px;
+}
+
+#checkboxpart{
+	display: flex;
+	width: 400px;
+	align-items: center;
+	justify-content: flex-start;
+	gap:8px;
+}
+#orangeButton{
+	width: 400px;
+	height:45px;
+	background: rgb(255,180,62);
+	border:none;
+	border-radius:3px;
+	font-size: 20px;
+}
+#forgetPass{
+	color: rgb(255,180,62);
+}
+#bottomText{
+	color:grey;
+	margin-top:10px;
+	width: 400px;
+	text-align: center;
+}
+#bottomText div{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-right: 60px;
+	margin-left:60px;
+	text-align: center;
+
+}
+.bottomLinks{
+	margin-top:5px;
+	color:grey;
+}
+
+.bottomLinks p{
+	color:grey;
+}
+.logo {
+	display: flex;
+	align-items: center;
+}
+}
+.logo h1{
+	font-size: 3rem;
+}
+.logo img{
+	width:140px;
+	heigh:90px;
+}
+.loginBottom{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap:20px;
+}
+.loginBottom form p{
+	font-weight: bold;
+}
+.loginBottom h1{
+	font-size: 25px;
+}
+.form{
+	background
+}
+.logo{
+	font-size: 20px;
+}
+.bottomLinksContainer{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap:25px;
+
+}
+.secondPage{
+	margin-bottom: 100px;
+}
+.secondPageContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 75%;
+    height: 700px;
+    margin: 0 auto;
+    margin-top: 100px;
+
+}
+.secondPageContainer h1{
+	color: rgb(0, 0, 0);
+    font-size: 44px;
+    font-weight: 600
+
+}
+.boxWrap1{
+
+	margin-bottom: 20px;
+	display: flex;
+	width: 100%;
+	justify-content: space-around;
+}
+#boxWrapMargin{
+	margin-top: 50px;
+}
+.boxesOrange {
+    background:
+    	url(vector23.png) no-repeat center center,
+   		rgba(251,181,23,0.8);
+   	background-size: cover;
+   	backdrop-filter: blur(10px);
+    width: 350px;
+    height: 300px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap:30px;
+    margin:0;
+    padding: 0;
+
+}
+.boxesLacivert{
+    background:
+    	url(vector23.png) no-repeat center center,
+   		brown;
+   	background-size: cover;
+   	backdrop-filter: blur(5px);
+    width: 350px;
+    height: 300px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap:30px;
+    margin:0;
+    padding: 0;
+    color:#fff;
+
+
+}
+.fa-solid.fa-globe {
+	font-size: 40px;
+	color:rgb(147,4,57);
+	margin: 0;
+}
+.text{
+	text-align: center;
+}
+
+.fa-solid.fa-cloud{
+	font-size: 40px;
+	color:rgb(0,0,0);
+	margin: 0;
+}
+.lastImage{
+	background: url(clouds39.jpg);
+	backdrop-filter: blur(10px);  
+	width: 100%;
+	height:800px;
+	background-position: center;
+	background-size: cover;
+	background-repeat: no-repeat;
+
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	color:#fff;
+	font-size: 6rem;
+
+}
+.footer{
+	background: grey;
+	width: 100%;
+	height:400px;
+}
+.footer-links{
+	display: block;
+}
